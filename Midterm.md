@@ -6,6 +6,7 @@ My project is a gyroscope/accelerometer controlled piezo electric speaker. What 
 
 ## Chip
 ![MPU-9250](https://cdn.sparkfun.com//assets/parts/1/1/3/0/6/13762-00a.jpg)
+
 So, for my project I used the SparkFun IMU Breakout - MPU-9250. This is a fairly priced chip(~$15.00 + s&h) packed with a ton of functionality. This is a 9DoF chip, which essentially means that it is packed with 3, 3-axis chips within one single chip! The 3, 3-axis chips include:
 1) 3-axis Gyroscope
 2) 3-axis Accelerometer
