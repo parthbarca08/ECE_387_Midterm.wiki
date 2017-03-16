@@ -14,7 +14,7 @@ So, for my project I used the SparkFun IMU Breakout - MPU-9250. This is a fairly
 All of these chips have their own scale and own interpretation method. In my projects, I only intend on using the gyroscope and the accelerometer. 
 
 ## How Does It Work?
-![Schematic](https://drive.google.com/file/d/0B3hO6R9tM3KaX1dYOVgwUy10LTg/view?usp=sharing)
+My project works on the fact of tilt and motion. If my project is tilted to one direction, the speaker will buzz half of the array of frequency from 120-1500Hz. The spectrum is from end to end, meaning that if the chip is tilted completely form left all the way to the right the full spectrum of the frequency will play. 
 ## Breakdown Of Code...
 
 ## Final Thoughts.
