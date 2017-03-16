@@ -18,7 +18,7 @@ All of these chips have their own scale and own interpretation method. In my pro
 
 This is a sample of how the IMU is hooked up. The 4 main pins that pertain to my project are hooked up to the arduino as shown in the graphic. The 4 main pins are GND which is ground, VDD which is power (3.3V), SDA which is I2C serial data, SCL which is the I2C serial clock and also functions as the SPI serial port clock.  
 ## How Does It Work?
-My project works on the fact of tilt and motion. If my project is tilted to one direction, the speaker will buzz half of the array of frequency from 120-1500Hz. The spectrum is from end to end, meaning that if the chip is tilted completely form left all the way to the right the full spectrum of the frequency will play. 
+My project works on the fact of tilt and motion. If the chip is tilted to one direction, the speaker will buzz half of the array of frequency from 120-1500Hz. The spectrum is from end to end, meaning that if the chip is tilted completely form left all the way to the right the full spectrum of the frequency will play. 
 ## Breakdown Of Code...
 
 ## Final Thoughts.
