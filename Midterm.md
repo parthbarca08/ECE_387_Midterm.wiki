@@ -65,4 +65,4 @@ Now for the sound...
 This is the main part of my project. I utilize two key Arduino function map() and tone(). The map() function allows me to utilize two main points of data, first is the range of the data from the IMU and second is the range of frequency that I want to output. The tone() function allows me to set the pin I want the data to be used as output as well as being able to use the map() function for the frequency range!
 
 ## Final Thoughts.
-[![Video](https://www.youtube.com/watch?v=02zum9PkErY)
+[![Video](http://img.youtube.com/vi/VIDEO-ID/0.jpg)](https://www.youtube.com/watch?v=02zum9PkErY)
