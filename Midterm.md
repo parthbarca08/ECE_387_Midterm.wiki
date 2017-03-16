@@ -38,7 +38,7 @@ Getting into the Void() loop:
 	myIMU.gy = myIMU.gyroCount[1];
 	myIMU.gz = myIMU.gyroCount[2]; 
 ```
-This block of code is the heartbeat of my project, this is how I obtain the raw data values and utilize them for my projects!
+This block of code is the heartbeat of my project, this is how I obtain the raw data values and utilize them for my projects! What happens here is that the arduino processes the analog data received from the IMU and converts it to a digital format. 
 
 ## Breakdown Of Code...
 
