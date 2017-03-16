@@ -1,4 +1,4 @@
-__``__# Gyroscope/Accelerometer Controlled Piezo Electric Speaker
+# Gyroscope/Accelerometer Controlled Piezo Electric Speaker
 
 ## Intro
 
