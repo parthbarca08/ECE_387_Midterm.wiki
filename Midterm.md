@@ -40,6 +40,28 @@ Getting into the Void() loop:
 ```
 This block of code is the heartbeat of my project, this is how I obtain the raw data values and utilize them for my projects! What happens here is that the arduino processes the analog data received from the IMU and converts it to a digital format. 
 
-## Breakdown Of Code...
+Now for the sound...
+
+```
+
+/* map(value, fromLow, fromHigh, toLow, toHigh)
+*  The map() function re-maps a number from one range to another. That is, a value of fromLow 
+*  would get mapped to toLow, a value of fromHigh to toHigh, values in-between to values in-between, etc.
+*/ 
+  val = map(myIMU.ax, -20000, 20000, 120, 1500);
+  prevVal = map(myIMU.ay, -20000, 20000, 120, 1500);
+  if (myIMU.gy <= -9000 || myIMU.gy >= 9000)
+   {
+     /* tone(pin, frequency, duration)
+     * I am utilizing the tone() function to output a frequency range of 120-1500Hz that is mapped from 
+     * the map() function.... map(lowAccelerometer, highAccelerometer, lowFrequency, highFrequency);
+     */
+     tone(8, val, 500);
+   }
+  else if(myIMU.gx <= -9000 || myIMU.gx >= 9000)
+   {
+     tone(8, prevVal, 500);
+   }
+```
 
 ## Final Thoughts.
