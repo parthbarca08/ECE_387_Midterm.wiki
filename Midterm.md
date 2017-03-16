@@ -62,7 +62,17 @@ Now for the sound...
      tone(8, prevVal, 500);
    }
 ```
-This is the main part of my project. I utilize two key Arduino function map() and tone(). The map() function allows me to utilize two main points of data, first is the range of the data from the IMU and second is the range of frequency that I want to output. The tone() function allows me to set the pin I want the data to be used as output as well as being able to use the map() function for the frequency range!
+This is the main part of my project. I utilized two key Arduino function map() and tone(). The map() function allows me to utilize two main points of data, first is the range of the data from the IMU and second is the range of frequency that I want to output. The tone() function allows me to set the pin I want the data to be used as output as well as being able to use the map() function for the frequency range!
+
+## Features/Libraries
+
+### SPI.h
+SPI is a 4-wire synchronous serial interface that uses two control lines and two data lines. The MPU-9250
+always operates as a Slave device during standard Master-Slave SPI operation.
+
+With respect to the Master, the Serial Clock output (SCLK), the Serial Data Output (SDO) and the Serial
+Data Input (SDI) are shared among the Slave devices. Each SPI slave device requires its own Chip Select
+(CS) line from the master. 
 
 ## Final Thoughts.
 Here is a video demonstrating the midterm project.
