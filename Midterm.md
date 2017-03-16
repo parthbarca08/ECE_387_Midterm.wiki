@@ -11,10 +11,10 @@ So, for my project I used the SparkFun IMU Breakout - MPU-9250. This is a fairly
 1) 3-axis Gyroscope
 2) 3-axis Accelerometer
 3) 3-axis Magnetometer
-All of these chips
+All of these chips have their own scale and own interpretation method. In my projects, I only intend on using the gyroscope and the accelerometer. 
 
 ## How Does It Work?
-
+![Schematic](https://drive.google.com/file/d/0B3hO6R9tM3KaX1dYOVgwUy10LTg/view?usp=sharing)
 ## Breakdown Of Code...
 
 ## Final Thoughts.
