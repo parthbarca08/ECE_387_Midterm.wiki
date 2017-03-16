@@ -42,7 +42,7 @@ This block of code is the heartbeat of my project, this is how I obtain the raw 
 
 Now for the sound...
 
-```C++
+```
 /* map(value, fromLow, fromHigh, toLow, toHigh)
 *  The map() function re-maps a number from one range to another. That is, a value of fromLow 
 *  would get mapped to toLow, a value of fromHigh to toHigh, values in-between to values in-between, etc.
@@ -62,5 +62,6 @@ Now for the sound...
      tone(8, prevVal, 500);
    }
 ```
+This is the main part of my project. I utilize two key Arduino function map() and tone(). The map() function allows me to utilize two main points of data, first is the range of the data from the IMU and second is the range of frequency that I want to output. The tone() function allows me to set the pin I want the data to be used as output as well as being able to use the map() function for the frequency range!
 
 ## Final Thoughts.
