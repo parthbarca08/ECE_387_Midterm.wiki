@@ -25,7 +25,8 @@ The main "initializer" for my chip is:
 `myIMU.calibrateMPU9250(myIMU.gyroBias, myIMU.accelBias);` This line of code does a lot in terms of setting up the proper orientation and making sure that the values are representative of the IMU's current orientation.
 
 Getting into the Void() loop:
-    ` myIMU.readAccelData(myIMU.accelCount);  // Read the x/y/z adc values
+
+``` myIMU.readAccelData(myIMU.accelCount);  // Read the x/y/z adc values
     myIMU.getAres();
 	myIMU.ax = myIMU.accelCount[0]; // using raw values w/o converting to g's 
 	myIMU.ay = myIMU.accelCount[1];
@@ -35,7 +36,7 @@ Getting into the Void() loop:
     myIMU.getGres();
 	myIMU.gx = myIMU.gyroCount[0]; // using raw values w/o converting to degrees per sec
 	myIMU.gy = myIMU.gyroCount[1];
-	myIMU.gz = myIMU.gyroCount[2];`
+	myIMU.gz = myIMU.gyroCount[2];```
 
 
 ## Breakdown Of Code...
