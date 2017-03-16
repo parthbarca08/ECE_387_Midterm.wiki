@@ -6,3 +6,6 @@ Data Sheet:
 SparkFun Hookup Guide:
 [Hookup Guide](https://learn.sparkfun.com/tutorials/mpu-9250-hookup-guide?_ga=1.205146064.1765071440.1475204696)
 
+MPU-9250 Github:
+[Github-MPU9250](https://github.com/sparkfun/MPU-9250_Breakout)
+
