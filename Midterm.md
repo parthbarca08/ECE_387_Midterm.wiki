@@ -21,7 +21,8 @@ This is a sample of how the IMU is hooked up. The 4 main pins that pertain to my
 My project works on the fact of tilt and motion. If the chip is tilted to one direction, the speaker will buzz half of the array of frequency from 120-1500Hz. The spectrum is from end to end, meaning that if the chip is tilted completely form left all the way to the right the full spectrum of the frequency will play. 
 
 #### Code Run Through:
-
+The main "initializer" for my chip is:
+`myIMU.calibrateMPU9250(myIMU.gyroBias, myIMU.accelBias);`
 ## Breakdown Of Code...
 
 ## Final Thoughts.
