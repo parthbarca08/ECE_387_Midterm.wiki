@@ -74,6 +74,16 @@ With respect to the Master, the Serial Clock output (SCLK), the Serial Data Outp
 Data Input (SDI) are shared among the Slave devices. Each SPI slave device requires its own Chip Select
 (CS) line from the master. 
 
+### MPU9250.h
+This library has all of the functionality to control the IMU. The MPU-9250 chip is an I2C sensor which means that it has a two-wire interface comprised of the signals serial data (SDA) and serial clock (SCL). The MPU-9250 always operates as a slave device when communicating to the system processor, which thus
+acts as the master.
+
+### Wire.h
+This library allows you to communicate with I2C / TWI devices. On the Arduino boards with the R3 layout (1.0 pinout), the SDA (data line) and SCL (clock line) are on the pin headers close to the AREF pin.
+
+### pitches.h
+This library contains the public constants for the values of each note, i.e NOTE C6. They are saved in the format of '#define NOTE_C6  1047'
+
 ## Final Thoughts.
 Here is a video demonstrating the midterm project.
 [![Video](https://xiaomininja.com/wp-content/uploads/2016/05/Top-6-video-player-for-ultimate-pleasure-on-Xiaomi-device.jpg)](https://www.youtube.com/watch?v=02zum9PkErY)
