@@ -88,4 +88,4 @@ This library contains the public constants for the values of each note, i.e NOTE
 Here is a video demonstrating the midterm project.
 [![Video](https://xiaomininja.com/wp-content/uploads/2016/05/Top-6-video-player-for-ultimate-pleasure-on-Xiaomi-device.jpg)](https://www.youtube.com/watch?v=02zum9PkErY)
 
-Overall I learned how to integrate a 9DoF IMU to an Arduino and utilize the data to control a piezo electric speaker.
+Overall I learned how to integrate a 9DoF IMU with an Arduino and utilize the raw data to control a piezo electric speaker. The key items that I learned from this midterm will help me immensely on both my personal final project as well as my group project, of which both are heavily reliant on the successful operation of the IMU! 
