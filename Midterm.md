@@ -42,8 +42,7 @@ This block of code is the heartbeat of my project, this is how I obtain the raw 
 
 Now for the sound...
 
-```
-
+```C++
 /* map(value, fromLow, fromHigh, toLow, toHigh)
 *  The map() function re-maps a number from one range to another. That is, a value of fromLow 
 *  would get mapped to toLow, a value of fromHigh to toHigh, values in-between to values in-between, etc.
