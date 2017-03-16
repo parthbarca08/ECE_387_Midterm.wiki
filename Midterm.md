@@ -36,7 +36,7 @@ Getting into the Void() loop:
     myIMU.getGres();
 	myIMU.gx = myIMU.gyroCount[0]; // using raw values w/o converting to degrees per sec
 	myIMU.gy = myIMU.gyroCount[1];
-	myIMU.gz = myIMU.gyroCount[2];```
+	myIMU.gz = myIMU.gyroCount[2];`
 
 
 ## Breakdown Of Code...
