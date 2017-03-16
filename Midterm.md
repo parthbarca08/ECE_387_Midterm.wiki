@@ -38,7 +38,7 @@ Getting into the Void() loop:
 	myIMU.gy = myIMU.gyroCount[1];
 	myIMU.gz = myIMU.gyroCount[2]; 
 ```
-
+This block of code is the heartbeat of my project, this is how I obtain the raw data values and utilize them for my projects!
 
 ## Breakdown Of Code...
 
